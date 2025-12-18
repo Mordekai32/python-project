@@ -22,6 +22,12 @@ I am a professional **Software Developer** focused on building high-performance 
 * **Key Feature:** Implemented complex SQL logic to ensure data integrity during transaction rollbacks.
 * **Tech:** React, Node.js, MySQL, TypeScript.
 * [🔗 View Repository](https://github.com/YOUR_USERNAME/sims-pro-v6)
+* ## 📊 GitHub Stats
+
+![Mordekai's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mordekai32&show_icons=true&theme=tokyonight&cache_seconds=86400)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mordekai32&layout=compact&theme=tokyonight&cache_seconds=86400)
+
 
 
 ### 🌐 Connect With Me
